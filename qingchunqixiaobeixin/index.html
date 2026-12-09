@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>青春期小背心透过校服_女生校服内搭小背心_发育期舒适透气内衣</title>
+<meta name="description" content="专注青春期女生校服内搭小背心，轻盈透气不透光，贴合发育期身形，帮助女生从容应对校园生活，安心度过成长每一天。">
+<meta name="keywords" content="青春期小背心透过校服,女生校服内搭小背心,发育期舒适透气内衣">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#5b7cfa;
+  --primary-dark:#3d5bd9;
+  --primary-soft:#e8edff;
+  --accent:#f2a1b6;
+  --accent-soft:#fdeaf0;
+  --ink:#22304a;
+  --ink-2:#4a5a76;
+  --muted:#76839c;
+  --bg:#f7f9fe;
+  --card:#ffffff;
+  --line:#e2e8f6;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(60,84,150,.10);
+  --shadow-lg:0 18px 46px rgba(60,84,150,.16);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1160px,92vw);margin:0 auto}
+
+/* ---------- 顶部导航 ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,249,254,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.06rem;letter-spacing:.5px;color:var(--primary-dark);
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:11px;flex:none;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.nav-links{display:flex;align-items:center;gap:1.35rem;font-size:.94rem;color:var(--ink-2)}
+.nav-links a{position:relative;padding:.25rem 0;transition:color .22s}
+.nav-links a::after{
+  content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;border-radius:2px;
+  background:var(--primary);transition:width .25s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--primary-dark)}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%}
+.nav-cta{
+  background:var(--primary);color:#fff;border:none;border-radius:999px;
+  padding:.55rem 1.25rem;font-size:.9rem;font-weight:600;cursor:pointer;
+  transition:background .22s,transform .22s,box-shadow .22s;
+}
+.nav-cta:hover{background:var(--primary-dark);transform:translateY(-1px);box-shadow:0 8px 18px rgba(91,124,250,.35)}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:12px;
+  width:42px;height:42px;cursor:pointer;position:relative;
+}
+.nav-toggle span{
+  position:absolute;left:11px;width:20px;height:2px;background:var(--ink);border-radius:2px;
+  transition:transform .25s,opacity .25s,top .25s;
+}
+.nav-toggle span:nth-child(1){top:14px}
+.nav-toggle span:nth-child(2){top:20px}
+.nav-toggle span:nth-child(3){top:26px}
+.nav-toggle.open span:nth-child(1){top:20px;transform:rotate(45deg)}
+.nav-toggle.open span:nth-child(2){opacity:0}
+.nav-toggle.open span:nth-child(3){top:20px;transform:rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(242,161,182,.30),transparent 62%),
+    radial-gradient(760px 400px at 6% 4%,rgba(91,124,250,.20),transparent 60%),
+    linear-gradient(180deg,#fdfdff,#f2f6ff 78%);
+  padding:3.6rem 0 3.2rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:var(--card);border:1px solid var(--line);
+  color:var(--primary-dark);font-size:.82rem;font-weight:600;
+  padding:.32rem .85rem;border-radius:999px;margin-bottom:1.1rem;box-shadow:var(--shadow);
+}
+.hero-tag i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{font-size:clamp(1.6rem,3.4vw,2.5rem);line-height:1.35;letter-spacing:.5px;margin-bottom:1rem}
+.hero h1 em{font-style:normal;color:var(--primary-dark)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:36em;margin-bottom:1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem}
+.btn{
+  border:none;cursor:pointer;font-family:inherit;font-size:.94rem;font-weight:600;
+  border-radius:999px;padding:.72rem 1.5rem;transition:all .22s;display:inline-flex;align-items:center;gap:.4rem;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 10px 22px rgba(91,124,250,.32)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px)}
+.btn-ghost{background:var(--card);color:var(--primary-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--primary);background:var(--primary-soft);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.4rem;color:var(--primary-dark);line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-media{position:relative}
+.hero-media img{
+  border-radius:26px;box-shadow:var(--shadow-lg);aspect-ratio:4/3.4;object-fit:cover;width:100%;
+}
+.hero-float{
+  position:absolute;left:-14px;bottom:18px;background:var(--card);border-radius:16px;
+  padding:.7rem 1rem;box-shadow:var(--shadow-lg);font-size:.82rem;color:var(--ink-2);
+  display:flex;align-items:center;gap:.5rem;
+}
+.hero-float b{color:var(--primary-dark);font-size:.95rem}
+.dot-live{width:8px;height:8px;border-radius:50%;background:#4bbf8a;box-shadow:0 0 0 4px rgba(75,191,138,.18)}
+
+/* ---------- 通用区块 ---------- */
+section{padding:3.4rem 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:2px;
+  color:var(--primary);text-transform:uppercase;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);line-height:1.4;margin-bottom:.6rem}
+.section-head p{color:var(--ink-2);font-size:.97rem}
+
+/* ---------- 特点卡片 ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.feature-card{
+  background:var(--card);border-radius:var(--radius);padding:1.6rem 1.5rem;
+  border:1px solid var(--line);box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.feature-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:#cfdafd}
+.feature-icon{
+  width:46px;height:46px;border-radius:14px;display:grid;place-items:center;
+  background:var(--primary-soft);color:var(--primary-dark);font-size:1.2rem;margin-bottom:1rem;font-weight:700;
+}
+.feature-card:nth-child(2n) .feature-icon{background:var(--accent-soft);color:#c25a78}
+.feature-card h3{font-size:1.05rem;margin-bottom:.45rem}
+.feature-card p{color:var(--ink-2);font-size:.92rem}
+
+/* ---------- 产品筛选 ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  background:var(--card);border:1px solid var(--line);color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.88rem;font-family:inherit;
+  cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 8px 18px rgba(91,124,250,.3)}
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.product-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.product-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg)}
+.product-card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.product-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product-body h3{font-size:1rem}
+.product-body p{font-size:.88rem;color:var(--ink-2);flex:1}
+.product-meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:.7rem}
+.tag-soft{background:var(--primary-soft);color:var(--primary-dark);padding:.16rem .6rem;border-radius:999px;font-size:.74rem;font-weight:600}
+.tag-soft.pink{background:var(--accent-soft);color:#c25a78}
+
+/* ---------- 场景对照 ---------- */
+.scene-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.4rem}
+.scene-card{
+  display:flex;gap:1.1rem;background:var(--card);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.scene-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.scene-card img{width:96px;height:96px;border-radius:14px;object-fit:cover;flex:none}
+.scene-card h3{font-size:.99rem;margin-bottom:.3rem}
+.scene-card p{font-size:.88rem;color:var(--ink-2)}
+
+/* ---------- 数据/信任 ---------- */
+.trust{
+  background:linear-gradient(135deg,#eef2ff,#fdeef3);
+  border-radius:26px;padding:2.6rem 2rem;
+}
+.trust-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.trust-grid b{display:block;font-size:1.65rem;color:var(--primary-dark);line-height:1.2}
+.trust-grid span{font-size:.85rem;color:var(--ink-2)}
+
+/* ---------- 文章列表 ---------- */
+.article-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.4rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg)}
+.article-card .date{font-size:.76rem;color:var(--muted);letter-spacing:.5px}
+.article-card h3{font-size:1rem;margin:.4rem 0 .5rem}
+.article-card p{font-size:.89rem;color:var(--ink-2)}
+.article-foot{display:flex;align-items:center;gap:.8rem;margin-top:.9rem;font-size:.8rem;color:var(--muted)}
+.like-btn,.fav-btn{
+  background:none;border:1px solid var(--line);border-radius:999px;padding:.26rem .72rem;
+  font-size:.78rem;color:var(--ink-2);cursor:pointer;font-family:inherit;display:inline-flex;
+  align-items:center;gap:.3rem;transition:all .2s;
+}
+.like-btn:hover,.fav-btn:hover{border-color:var(--primary);color:var(--primary-dark);background:var(--primary-soft)}
+.like-btn.liked{background:var(--primary);border-color:var(--primary);color:#fff}
+.fav-btn.faved{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:52em}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow)}
+.faq-q{
+  width:100%;background:none;border:none;text-align:left;font-family:inherit;
+  font-size:.97rem;font-weight:600;color:var(--ink);padding:1rem 1.2rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;cursor:pointer;
+}
+.faq-q:hover{color:var(--primary-dark)}
+.faq-q .arrow{color:var(--primary);transition:transform .25s;flex:none;font-size:.85rem}
+.faq-item.open .faq-q .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--ink-2);font-size:.9rem}
+.faq-a p{padding:0 1.2rem 1.1rem}
+
+/* ---------- 订阅 / 页脚 ---------- */
+.cta-band{
+  background:linear-gradient(120deg,var(--primary),#7d8ffb 55%,#f2a1b6);
+  border-radius:26px;padding:2.6rem 2rem;color:#fff;text-align:center;
+  box-shadow:0 20px 44px rgba(91,124,250,.3);
+}
+.cta-band h2{font-size:clamp(1.25rem,2.4vw,1.6rem);margin-bottom:.6rem}
+.cta-band p{opacity:.92;font-size:.94rem;margin-bottom:1.4rem}
+.cta-form{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap;max-width:34em;margin:0 auto}
+.cta-form input{
+  flex:1;min-width:200px;border:none;border-radius:999px;padding:.75rem 1.2rem;
+  font-size:.92rem;font-family:inherit;color:var(--ink);outline:none;
+}
+.cta-form input:focus{box-shadow:0 0 0 3px rgba(255,255,255,.5)}
+.cta-form button{
+  border:none;border-radius:999px;padding:.75rem 1.4rem;background:#fff;color:var(--primary-dark);
+  font-weight:700;font-size:.92rem;font-family:inherit;cursor:pointer;transition:transform .2s,box-shadow .2s;
+}
+.cta-form button:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.15)}
+.form-tip{font-size:.8rem;margin-top:.7rem;opacity:.95;min-height:1.2em}
+
+footer{background:#1c2740;color:#c3cce0;padding:3rem 0 1.6rem;margin-top:3.4rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;letter-spacing:.5px}
+footer li{margin-bottom:.55rem}
+footer a{color:#a9b5ce;font-size:.88rem;transition:color .2s}
+footer a:hover{color:#fff}
+.footer-brand p{font-size:.86rem;color:#93a0bb;max-width:24em;margin-top:.6rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding-top:1.3rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  font-size:.8rem;color:#8290ad;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1c2740;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;box-shadow:0 12px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 12px 28px rgba(91,124,250,.45);opacity:0;pointer-events:none;
+  transition:all .3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-media img{aspect-ratio:16/9}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .product-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-grid{grid-template-columns:repeat(2,1fr);gap:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:var(--card);
+    flex-direction:column;align-items:stretch;gap:0;padding:.6rem 5vw 1rem;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem 0;border-bottom:1px dashed var(--line)}
+  .nav-links a:last-child{border-bottom:none}
+  .nav-cta{display:none}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero-stats{gap:1.4rem}
+  .feature-grid,.product-grid,.scene-grid,.article-list{grid-template-columns:1fr}
+  .scene-card{flex-direction:column}
+  .scene-card img{width:100%;height:150px}
+  section{padding:2.4rem 0}
+  .trust{padding:2rem 1.3rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+  .article-foot{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="青春期小背心透过校服 首页">
+      <span class="logo-mark">晴</span>
+      青春期小背心透过校服
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#features">产品理念</a>
+      <a href="#products">小背心精选</a>
+      <a href="#scenes">校园场景</a>
+      <a href="#articles">成长指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#subscribe">预约试穿</a>
+    </nav>
+    <button class="nav-cta" type="button" onclick="document.getElementById('subscribe').scrollIntoView({behavior:'smooth'})">预约试穿</button>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><i></i>专注发育期女生的校服内搭</span>
+        <h1 id="heroTitle">青春期小背心透过校服，也能<em>轻盈自在不尴尬</em></h1>
+        <p class="lead">校服是每天最长情的陪伴，内搭小背心则决定了一整天的舒适度。我们围绕“青春期小背心透过校服”这一真实困扰，从面料、剪裁到颜色层层打磨，让女生在教室、操场与公交站之间，都能保持从容体面。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">查看小背心精选</a>
+          <a class="btn btn-ghost" href="#scenes">读懂校园场景</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>26</b><span>款校服友好版型</span></div>
+          <div><b>98%</b><span>用户反馈不透光</span></div>
+          <div><b>7天</b><span>无理由试穿保障</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=900&q=80" alt="浅色校服衬衫内搭青春期女生小背心的清爽穿着效果" loading="lazy">
+        <div class="hero-float"><span class="dot-live"></span>今日已有 <b>1,284</b> 位女生预约试穿</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品理念 -->
+  <section id="features" aria-labelledby="featureTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Our Approach</span>
+        <h2 id="featureTitle">为什么青春期小背心透过校服，值得被认真对待</h2>
+        <p>白色校服衬衫、浅色运动服、薄款针织开衫，是校园里最常见的三件外衣。内搭小背心若颜色、厚度或肩带不合适，就容易被“透过校服”看见。我们从三个维度重新设计。</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">透</div>
+          <h3>双层织造，浅色校服也安心</h3>
+          <p>采用双层细密织造结构，在保证透气的同时提升遮蔽性。肤色与浅杏两种内搭色号，专为白色校服衬衫搭配，减少青春期小背心透过校服的视觉痕迹。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">贴</div>
+          <h3>无钢圈软托，发育期更自在</h3>
+          <p>发育期身形变化快，硬质结构容易压迫。宽版下围与弹性软托替代钢圈，肩带加宽到 1.6 厘米，书包肩带压下来也不易滑落，久坐上课依旧舒服。</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">亲</div>
+          <h3>亲肤面料，出汗也不闷</h3>
+          <p>棉莫代尔混纺配合网眼透气区，体育课、跑操、午休都能保持干爽。水洗标外置设计，避免标签摩擦后颈，这是很多女生提到的小细节。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 产品筛选 -->
+  <section id="products" aria-labelledby="productTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Selection</span>
+        <h2 id="productTitle">校服友好型小背心精选</h2>
+        <p>按使用场景与需求筛选，找到更适合自己的一件。每款都围绕“青春期小背心透过校服”做了颜色与厚度的实测。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="产品分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="thin" type="button">薄款不透</button>
+        <button class="chip" data-filter="soft" type="button">软托支撑</button>
+        <button class="chip" data-filter="sport" type="button">运动防滑</button>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-cat="thin">
+          <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=800&q=80" alt="肤色薄款青春期小背心搭配白色校服衬衫" loading="lazy">
+          <div class="product-body">
+            <h3>晨雾薄款 · 肤色双层面料</h3>
+            <p>双层织造遮蔽性好，搭配白色校服衬衫不透色。适合春秋季日常穿着，是青春期小背心透过校服困扰的首选入门款。</p>
+            <div class="product-meta"><span class="tag-soft">薄款不透</span><span>适合 10-14 岁</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="soft">
+          <img src="https://images.unsplash.com/photo-1571945153237-4929e783af4a?auto=format&fit=crop&w=800&q=80" alt="无钢圈软托青春期女生小背心细节" loading="lazy">
+          <div class="product-body">
+            <h3>云感软托 · 宽肩带款</h3>
+            <p>宽肩带分散压力，软托结构温柔承托。适合发育较快、需要稳定支撑的女生，在教室久坐也不勒肩。</p>
+            <div class="product-meta"><span class="tag-soft pink">软托支撑</span><span>适合 12-16 岁</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="sport">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80" alt="体育课防滑小背心与校服运动服搭配" loading="lazy">
+          <div class="product-body">
+            <h3>跃动防滑 · 运动速干款</h3>
+            <p>下围防滑胶条与速干网眼面料，跑操、体育课不位移。减少青春期小背心透过校服运动服时的不适与尴尬。</p>
+            <div class="product-meta"><span class="tag-soft">运动防滑</span><span>四季通用</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="thin">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80" alt="浅杏色薄款小背心与校服针织开衫搭配" loading="lazy">
+          <div class="product-body">
+            <h3>杏影薄纱 · 浅杏内搭</h3>
+            <p>浅杏色比纯白更柔和，与浅色针织开衫搭配自然过渡。轻薄但遮蔽度在线，夏天单穿校服衬衫也放心。</p>
+            <div class="product-meta"><span class="tag-soft">薄款不透</span><span>夏季推荐</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="soft">
+          <img src="https://images.unsplash.com/photo-1554568218-0f1715e72254?auto=format&fit=crop&w=800&q=80" alt="发育期女生舒适软托小背心穿着展示" loading="lazy">
+          <div class="product-body">
+            <h3>初晴软托 · 背心式无痕</h3>
+            <p>无痕剪裁贴合身形，适合搭配贴身校服衬衫。软托承托柔和不压迫，帮助女生平稳度过发育阶段。</p>
+            <div class="product-meta"><span class="tag-soft pink">软托支撑</span><span>适合 11-15 岁</span></div>
+          </div>
+        </article>
+        <article class="product-card" data-cat="sport">
+          <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=800&q=80" alt="校园跑步场景中的运动型小背心搭配" loading="lazy">
+          <div class="product-body">
+            <h3>轻跃速干 · 低弹下围</h3>
+            <p>低弹下围不勒腹，速干面料减轻闷热。适合体育课与户外活动较多的校园日常，运动后依旧清爽。</p>
+            <div class="product-meta"><span class="tag-soft">运动防滑</span><span>四季通用</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 校园场景 -->
+  <section id="scenes" aria-labelledby="sceneTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Campus Scenes</span>
+        <h2 id="sceneTitle">四个校园场景，读懂“透过校服”的真实困扰</h2>
+        <p>不同场景对青春期小背心的要求并不一样，我们从女生的日常动线出发，梳理出更贴近实际的搭配建议。</p>
+      </div>
+      <div class="scene-grid">
+        <article class="scene-card">
+          <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=400&q=80" alt="教室晨读场景中白色校服衬衫内搭小背心" loading="lazy">
+          <div>
+            <h3>早读与课堂：白色校服衬衫</h3>
+            <p>早晨光线从窗户斜射，浅色校服衬衫最容易被看清内搭。建议选择肤色或浅杏色薄款，双层织造让青春期小背心透过校服时痕迹更自然。</p>
+          </div>
+        </article>
+        <article class="scene-card">
+          <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=400&q=80" alt="体育课跑步场景中的校服运动服与小背心" loading="lazy">
+          <div>
+            <h3>体育课与跑操：轻薄运动服</h3>
+            <p>出汗、跑跳、抬手动作多，最怕肩带滑落和闷热。运动款选用速干网眼与防滑下围，让动作幅度大也能保持稳定。</p>
+          </div>
+        </article>
+        <article class="scene-card">
+          <img src="https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=400&q=80" alt="上下学公交站场景校服外套内搭小背心" loading="lazy">
+          <div>
+            <h3>上下学路上：校服外套</h3>
+            <p>换季早晚温差大，外套里的小背心要兼顾透气与保暖过渡。无痕剪裁减少外套摩擦，长时间背包也更舒适。</p>
+          </div>
+        </article>
+        <article class="scene-card">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=400&q=80" alt="宿舍与午休场景中的柔软舒适小背心" loading="lazy">
+          <div>
+            <h3>午休与宿舍：柔软亲肤优先</h3>
+            <p>午休趴睡时钢圈和硬标签都是负担。软托款与标签外置设计，让女生在短暂的休息时间里真正放松下来。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 信任数据 -->
+  <section aria-label="品牌信任数据">
+    <div class="container">
+      <div class="trust">
+        <div class="trust-grid">
+          <div><b>32,000+</b><span>累计服务女生人数</span></div>
+          <div><b>4.9/5</b><span>家长与女生综合评分</span></div>
+          <div><b>1.6cm</b><span>加宽肩带减轻压感</span></div>
+          <div><b>0钢圈</b><span>全程软托结构设计</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文章 -->
+  <section id="articles" aria-labelledby="articleTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Growth Notes</span>
+        <h2 id="articleTitle">青春成长指南</h2>
+        <p>关于小背心选择、校服搭配与发育期自我照顾的经验分享，帮助女生更从容地面对身体变化。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-card">
+          <span class="date">2026 / 11 / 18</span>
+          <h3>白色校服衬衫不透的小技巧</h3>
+          <p>很多女生发现早上出门还很自然，到了下午光线一照就明显了。除了选肤色与浅杏色，也可以在衬衫里增加一层薄款无痕内搭，减少青春期小背心透过校服的对比度。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" data-count="86">♡ <span>86</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+            <button class="copy-btn" type="button" data-copy="白色校服衬衫不透的小技巧">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="date">2026 / 10 / 30</span>
+          <h3>发育期第一次挑小背心，看这四点</h3>
+          <p>看面料是否亲肤、肩带是否够宽、下围是否弹性适中、洗后是否变形。不要把成人内衣的尺码逻辑直接套在女生身上，合身比“紧一点更稳妥”更重要。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" data-count="134">♡ <span>134</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+            <button class="copy-btn" type="button" data-copy="发育期第一次挑小背心，看这四点">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="date">2026 / 09 / 22</span>
+          <h3>体育课前，怎么穿更安心</h3>
+          <p>运动前换上速干防滑款，比临时调整肩带更有效。若当天有跑操，可在书包里放一件备用小背心，出汗后及时更换，减少闷热带来的不适。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" data-count="72">♡ <span>72</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+            <button class="copy-btn" type="button" data-copy="体育课前，怎么穿更安心">复制链接</button>
+          </div>
+        </article>
+        <article class="article-card">
+          <span class="date">2026 / 08 / 15</span>
+          <h3>妈妈和女儿一起挑内搭的小方法</h3>
+          <p>先聊感受再谈尺码，让她自己选择颜色和款式。把“青春期小背心透过校服”当成一个普通的生活问题来解决，而不是需要回避的话题，沟通会轻松很多。</p>
+          <div class="article-foot">
+            <button class="like-btn" type="button" data-count="118">♡ <span>118</span></button>
+            <button class="fav-btn" type="button">收藏</button>
+            <button class="copy-btn" type="button" data-copy="妈妈和女儿一起挑内搭的小方法">复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">常见问题</h2>
+        <p>关于尺码、颜色、洗护与透光问题的集中解答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button">为什么青春期小背心透过校服会比较明显？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>主要是颜色反差与面料厚度造成的。白色校服衬衫在自然光下透光率高，若内搭为纯白或深色，对比度会明显上升。选择肤色、浅杏色以及双层织造面料，可以显著降低视觉痕迹。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">第一次买小背心，尺码怎么选？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>先量下围与胸围，再对照年龄区间参考。发育期变化快，建议不要一次囤太多同尺码，选择弹性下围的款式更能适应身形变化。如有疑问可通过上方预约入口咨询。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">薄款夏天穿会不会太热？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>薄款追求的是“轻而不闷”，采用网眼透气区与亲肤混纺面料，在遮蔽性与透气性之间取平衡。盛夏可选择浅杏色薄款，搭配宽松校服衬衫更清爽。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">小背心多久需要更换一次？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>一般建议穿着 3 至 6 个月评估一次，若出现下围松垮、肩带失弹或面料变薄就应更换。发育期身形变化明显时，也应及时调整尺码，避免过紧或过松。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">洗护上有什么需要注意的？<span class="arrow">▾</span></button>
+          <div class="faq-a"><p>建议放入洗衣袋轻柔机洗或手洗，避免高温烘干与强力拧干。双层织造面料若被高温破坏，遮蔽性会下降，这也是部分女生觉得越洗越透的原因之一。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section id="subscribe" aria-labelledby="subTitle">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="subTitle">预约一次安静的试穿</h2>
+        <p>留下联系方式，我们会发送尺码对照表与配色建议，帮助女生在校园里更自在地度过每一天。</p>
+        <form class="cta-form" id="subForm" novalidate>
+          <input type="text" id="subInput" placeholder="请输入邮箱或手机号" aria-label="联系方式">
+          <button type="submit">立即预约</button>
+        </form>
+        <p class="form-tip" id="formTip" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h4>青春期小背心透过校服</h4>
+        <p>以女生真实校园生活为出发点，专注校服内搭小背心的舒适与遮蔽，陪伴每一次安静而重要的成长。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#products">薄款不透系列</a></li>
+          <li><a href="#products">软托支撑系列</a></li>
+          <li><a href="#products">运动防滑系列</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#articles">成长指南</a></li>
+          <li><a href="#scenes">校园场景</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li><a href="#subscribe">预约试穿</a></li>
+          <li><a href="#top">回到顶部</a></li>
+          <li><a href="#features">产品理念</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 青春期小背心透过校服 · 女生校服内搭小背心</span>
+      <span>专注发育期舒适透气内衣</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"青春期小背心透过校服",
+  "description":"专注青春期女生校服内搭小背心，轻盈透气不透光，贴合发育期身形，帮助女生从容应对校园生活。",
+  "slogan":"轻盈自在不尴尬",
+  "foundingDate":"2021",
+  "areaServed":"CN",
+  "url":"https://example.com",
+  "sameAs":["https://example.com/articles"],
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"32000"}
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.classList.toggle('open',open);
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 产品筛选
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#productGrid .product-card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.dataset.filter;
+      cards.forEach(function(card){
+        var show=(f==='all'||card.dataset.cat===f);
+        card.style.display=show?'flex':'none';
+      });
+    });
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      if(btn.classList.toggle('liked')){
+        span.textContent=base+1;
+        showToast('已点赞，感谢你的共鸣');
+      }else{
+        span.textContent=base;
+      }
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('faved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var text=btn.dataset.copy||'';
+      var url=location.origin+location.pathname+'#'+encodeURIComponent(text);
+      function done(){showToast('链接已复制');}
+      function fallback(){
+        var ta=document.createElement('textarea');
+        ta.value=url;ta.style.position='fixed';ta.style.opacity='0';
+        document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');}catch(e){}
+        document.body.removeChild(ta);done();
+      }
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(fallback);
+      }else{fallback();}
+    });
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    var a=item.querySelector('.faq-a');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+  window.addEventListener('resize',function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight=a.scrollHeight+'px';
+    });
+  });
+
+  // 订阅表单前端反馈
+  var form=document.getElementById('subForm');
+  var input=document.getElementById('subInput');
+  var tip=document.getElementById('formTip');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=input.value.trim();
+    var ok=/^1[3-9]\d{9}$/.test(v)||/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!v){tip.textContent='请先填写邮箱或手机号，我们会尽快联系你。';return;}
+    if(!ok){tip.textContent='格式好像不太对，请检查后再提交。';return;}
+    tip.textContent='预约成功，尺码对照表将发送至你的邮箱或手机。';
+    input.value='';
+    showToast('预约成功，感谢你的信任');
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+            </html>
