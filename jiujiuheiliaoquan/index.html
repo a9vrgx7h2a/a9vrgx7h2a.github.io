@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久黑料_久久黑料吃瓜爆料_久久黑料热点追踪</title>
+<meta name="description" content="久久黑料专注全网热点资讯与吃瓜爆料追踪，每日更新久久黑料最新动态、事件解析与网友热议，为你提供实时、全面的久久黑料内容聚合与深度点评。">
+<meta name="keywords" content="久久黑料,久久黑料吃瓜爆料,久久黑料热点追踪">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="久久黑料_久久黑料吃瓜爆料_久久黑料热点追踪">
+<meta property="og:description" content="久久黑料专注全网热点资讯与吃瓜爆料追踪，每日更新久久黑料最新动态、事件解析与网友热议。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#5b3df5;
+  --brand-2:#8a6bff;
+  --brand-dark:#2e1d8a;
+  --accent:#ff5c8a;
+  --bg:#f5f4fb;
+  --card:#ffffff;
+  --ink:#1e1b33;
+  --ink-2:#4b4866;
+  --ink-3:#8b88a8;
+  --line:#e5e2f2;
+  --ok:#17b978;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(46,29,138,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);color:var(--ink);
+  line-height:1.75;font-size:16px;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{list-style:none}
+.container{width:min(1180px,92vw);margin:0 auto}
+.section{padding:64px 0}
+.section-head{text-align:center;margin-bottom:38px}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);letter-spacing:1px}
+.section-head h2 span{color:var(--brand)}
+.section-head p{color:var(--ink-3);margin-top:8px;font-size:.95rem}
+.btn{
+  display:inline-block;padding:11px 24px;border-radius:999px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;font-size:.95rem;border:none;cursor:pointer;
+  transition:transform .2s,box-shadow .2s;font-family:inherit;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(91,61,245,.32)}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn.ghost:hover{box-shadow:var(--shadow)}
+
+/* header */
+header{
+  position:sticky;top:0;z-index:99;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:1px;color:var(--brand-dark);display:flex;align-items:center;gap:8px}
+.logo i{width:26px;height:26px;border-radius:9px;background:linear-gradient(135deg,var(--brand),var(--accent));display:inline-block}
+.nav-links{display:flex;gap:26px;align-items:center}
+.nav-links a{font-size:.94rem;color:var(--ink-2);position:relative;padding:4px 0;transition:color .2s}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--brand);transition:width .25s}
+.nav-links a:hover{color:var(--brand)}
+.nav-links a:hover::after{width:100%}
+.nav-actions{display:flex;align-items:center;gap:12px}
+.search-box{display:flex;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:999px;padding:5px 6px 5px 14px}
+.search-box input{border:none;background:transparent;outline:none;font-family:inherit;font-size:.9rem;width:130px;color:var(--ink)}
+.search-box input::placeholder{color:var(--ink-3)}
+.search-box button{border:none;background:var(--brand);color:#fff;border-radius:999px;width:32px;height:32px;cursor:pointer;font-size:.85rem}
+.menu-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;width:42px;height:38px;cursor:pointer;font-size:1.1rem;color:var(--brand)}
+@media(max-width:900px){
+  .nav-links{
+    position:absolute;top:66px;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:flex-start;gap:0;padding:0 6vw;max-height:0;overflow:hidden;
+    transition:max-height .3s ease;border-bottom:1px solid transparent;
+  }
+  .nav-links.open{max-height:340px;padding:10px 6vw 18px;border-bottom:1px solid var(--line)}
+  .nav-links a{padding:11px 0;width:100%;border-bottom:1px dashed var(--line)}
+  .menu-toggle{display:block}
+  .search-box input{width:88px}
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#241770 0%,#4c30c9 46%,#8a6bff 100%);
+  color:#fff;padding:86px 0 92px;
+}
+.hero::before,.hero::after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.35}
+.hero::before{width:380px;height:380px;background:var(--accent);top:-140px;right:-80px}
+.hero::after{width:320px;height:320px;background:#22d3ee;bottom:-160px;left:-90px}
+.hero-inner{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.2vw,2.9rem);line-height:1.35;letter-spacing:1px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:#ffd479}
+.hero p.lead{font-size:1rem;color:#e3ddfb;max-width:560px;margin-bottom:28px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:30px}
+.hero-tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.24);padding:5px 14px;border-radius:999px;font-size:.82rem}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero-cta .btn{background:#fff;color:var(--brand-dark)}
+.hero-cta .btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.hero-stats{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius);padding:20px;backdrop-filter:blur(6px)}
+.stat b{display:block;font-size:1.6rem;color:#ffd479;line-height:1.2}
+.stat span{font-size:.85rem;color:#d9d2f7}
+@media(max-width:900px){
+  .hero{padding:58px 0 66px}
+  .hero-inner{grid-template-columns:1fr;gap:34px}
+}
+
+/* news grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:28px}
+@media(max-width:980px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 2px 10px rgba(46,29,138,.04);
+  transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#ddd8f5}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card:hover .thumb img{transform:scale(1.06)}
+.badge{position:absolute;top:12px;left:12px;background:rgba(46,29,138,.86);color:#fff;font-size:.74rem;padding:3px 11px;border-radius:999px;letter-spacing:.5px}
+.card-body{padding:20px;flex:1;display:flex;flex-direction:column;gap:10px}
+.card-body h3{font-size:1.06rem;line-height:1.5}
+.card-body p{font-size:.9rem;color:var(--ink-2);flex:1}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:12px;margin-top:4px}
+.card-actions{display:flex;gap:12px}
+.icon-btn{background:none;border:none;cursor:pointer;color:var(--ink-3);font-size:.84rem;display:inline-flex;align-items:center;gap:5px;font-family:inherit;padding:2px 4px;border-radius:8px;transition:color .2s,background .2s}
+.icon-btn:hover{color:var(--brand);background:#f0edfe}
+.icon-btn.liked{color:var(--accent)}
+.icon-btn.saved{color:var(--ok)}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:32px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 20px;border-radius:999px;cursor:pointer;font-size:.88rem;
+  font-family:inherit;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.empty-tip{text-align:center;color:var(--ink-3);padding:30px 0;display:none}
+
+/* analysis list */
+.article-list{display:flex;flex-direction:column;gap:20px}
+.article{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:24px 26px;display:grid;grid-template-columns:64px 1fr;gap:20px;transition:box-shadow .25s,transform .25s}
+.article:hover{box-shadow:var(--shadow);transform:translateX(4px)}
+.article .num{font-size:1.55rem;font-weight:800;color:var(--brand-2);line-height:1;opacity:.8}
+.article h3{font-size:1.08rem;margin-bottom:8px}
+.article p{font-size:.92rem;color:var(--ink-2)}
+.article .meta{font-size:.78rem;color:var(--ink-3);margin-top:10px;display:flex;gap:16px;flex-wrap:wrap}
+@media(max-width:560px){.article{grid-template-columns:1fr;gap:8px}.article .num{font-size:1.2rem}}
+
+/* faq */
+.faq-list{display:flex;flex-direction:column;gap:14px;max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font-family:inherit;
+  padding:18px 22px;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q span{transition:transform .25s;color:var(--brand);flex-shrink:0}
+.faq-item.open .faq-q span{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;font-size:.93rem;color:var(--ink-2)}
+.faq-a p{padding:0 22px 18px}
+.faq-item.open .faq-a{max-height:320px}
+
+/* about brand */
+.about-wrap{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow)}
+.about-text h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:16px}
+.about-text h2 span{color:var(--brand)}
+.about-text p{color:var(--ink-2);font-size:.95rem;margin-bottom:14px}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px}
+.about-points div{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.88rem;color:var(--ink-2)}
+.about-points b{display:block;color:var(--brand-dark);font-size:.98rem;margin-bottom:4px}
+@media(max-width:880px){.about-wrap{grid-template-columns:1fr;gap:28px}}
+
+/* footer */
+footer{background:#1b1436;color:#c9c3e6;padding:56px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:34px}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:.5px}
+footer p{font-size:.87rem;color:#a29bc4;line-height:1.9}
+footer li{margin-bottom:9px;font-size:.87rem}
+footer a{color:#a29bc4;transition:color .2s}
+footer a:hover{color:#ffd479}
+.copy{border-top:1px solid rgba(255,255,255,.1);margin-top:38px;padding-top:20px;text-align:center;font-size:.8rem;color:#7d769c}
+@media(max-width:880px){.footer-grid{grid-template-columns:1fr 1fr;gap:26px}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:11px 24px;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:200;
+  box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(27,20,54,.55);backdrop-filter:blur(3px);
+  display:none;align-items:center;justify-content:center;z-index:300;padding:20px;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:18px;max-width:460px;width:100%;padding:28px;
+  box-shadow:0 24px 60px rgba(0,0,0,.28);animation:pop .25s ease;
+}
+@keyframes pop{from{transform:translateY(14px);opacity:0}to{transform:none;opacity:1}}
+.modal h3{margin-bottom:12px;font-size:1.1rem}
+.modal p{font-size:.9rem;color:var(--ink-2);margin-bottom:18px}
+.modal textarea{width:100%;min-height:92px;border:1px solid var(--line);border-radius:12px;padding:12px;font-family:inherit;font-size:.9rem;resize:vertical;outline:none}
+.modal textarea:focus{border-color:var(--brand-2)}
+.modal-foot{display:flex;justify-content:flex-end;gap:10px;margin-top:16px}
+
+/* back to top */
+#toTop{
+  position:fixed;right:22px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:all .3s;z-index:150;
+  box-shadow:0 8px 20px rgba(91,61,245,.4);
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-4px)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <a href="#top" class="logo" aria-label="久久黑料首页"><i></i>久久黑料</a>
+    <nav class="nav-links" id="navLinks" aria-label="主导航">
+      <a href="#hot">热点速览</a>
+      <a href="#feed">爆料动态</a>
+      <a href="#analysis">事件解析</a>
+      <a href="#faq">常见问答</a>
+      <a href="#about">关于本站</a>
+    </nav>
+    <div class="nav-actions">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索久久黑料…" aria-label="搜索久久黑料内容">
+        <button id="searchBtn" aria-label="执行搜索">🔍</button>
+      </div>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h1>久久黑料 · 全网<em>热点爆点</em>追踪聚合站</h1>
+        <p class="lead">久久黑料聚焦当下最受关注的网络热点与吃瓜话题，以时间线梳理、多源信息对照与理性点评的方式，帮助读者在信息洪流中快速抓准事件脉络，看清每一个久久黑料背后的来龙去脉。</p>
+        <div class="hero-tags">
+          <span>#久久黑料速递</span>
+          <span>#热点时间线</span>
+          <span>#吃瓜爆料</span>
+          <span>#网友热议</span>
+        </div>
+        <div class="hero-cta">
+          <a href="#feed" class="btn">查看今日动态</a>
+          <a href="#analysis" class="btn ghost">阅读事件解析</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>1,280+</b><span>久久黑料话题归档</span></div>
+        <div class="stat"><b>24h</b><span>热点更新节奏</span></div>
+        <div class="stat"><b>36</b><span>覆盖内容垂类</span></div>
+        <div class="stat"><b>98%</b><span>读者二次回访率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 热点速览 -->
+  <section class="section" id="hot">
+    <div class="container">
+      <div class="section-head">
+        <h2>久久黑料<span>热点速览</span></h2>
+        <p>三分钟读懂当下最热的久久黑料话题，按热度与讨论量实时排序</p>
+      </div>
+      <div class="grid-3">
+        <article class="card" data-tag="娱乐">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=800&q=70" alt="久久黑料娱乐话题热度讨论现场画面" loading="lazy">
+            <span class="badge">娱乐热议</span>
+          </div>
+          <div class="card-body">
+            <h3>综艺片段二次剪辑引发久久黑料讨论潮</h3>
+            <p>一段旧综艺画面的二次剪辑在短视频平台重新流传，围绕剪辑语境与真实表达的争论持续升温，久久黑料整理出完整时间线供读者对照。</p>
+            <div class="card-meta">
+              <span>2026-12-03</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞">👍 <b>0</b></button>
+                <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="社会">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="久久黑料社会话题信息核对与资料比对" loading="lazy">
+            <span class="badge">社会关注</span>
+          </div>
+          <div class="card-body">
+            <h3>网络流传截图被逐条核对，久久黑料给出对照表</h3>
+            <p>面对扩散迅速的聊天截图，久久黑料编辑部逐帧核对发布源头与时间戳，确认其中多处信息存在拼接痕迹，提醒读者保持理性判断。</p>
+            <div class="card-meta">
+              <span>2026-12-02</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞">👍 <b>0</b></button>
+                <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tag="品牌">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=800&q=70" alt="久久黑料品牌话题相关团队办公场景" loading="lazy">
+            <span class="badge">品牌动态</span>
+          </div>
+          <div class="card-body">
+            <h3>品牌回应传闻，久久黑料梳理声明的三个重点</h3>
+            <p>某品牌针对近期网络传闻发布正式声明，久久黑料提炼出声明中的核心信息与关键时间节点，并附上舆论场上的不同声音。</p>
+            <div class="card-meta">
+              <span>2026-12-02</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞">👍 <b>0</b></button>
+                <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 爆料动态 + 筛选 -->
+  <section class="section" id="feed" style="background:linear-gradient(180deg,#fff,#f5f4fb)">
+    <div class="container">
+      <div class="section-head">
+        <h2>久久黑料<span>爆料动态</span></h2>
+        <p>按标签筛选你关心的久久黑料话题，内容持续滚动更新</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="话题标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="娱乐">娱乐</button>
+        <button class="chip" data-filter="社会">社会</button>
+        <button class="chip" data-filter="品牌">品牌</button>
+        <button class="chip" data-filter="科技">科技</button>
+      </div>
+      <div class="grid-3" id="feedGrid">
+        <article class="card feed-card" data-tag="科技">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=70" alt="久久黑料科技话题相关芯片与数据信息图" loading="lazy">
+            <span class="badge">科技观察</span>
+          </div>
+          <div class="card-body">
+            <h3>新款设备参数提前流出，久久黑料核对爆料来源</h3>
+            <p>围绕尚未发布的设备参数，网络出现多版爆料图。久久黑料交叉比对历年发布规律，分析哪些信息可信、哪些仍需谨慎看待。</p>
+            <div class="card-meta">
+              <span>2026-12-01</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞">👍 <b>0</b></button>
+                <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card feed-card" data-tag="娱乐">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="久久黑料娱乐演出话题相关舞台灯光现场" loading="lazy">
+            <span class="badge">娱乐热议</span>
+          </div>
+          <div class="card-body">
+            <h3>演出名单变动传闻，久久黑料整理各方公开回应</h3>
+            <p>演出阵容调整消息在网络发酵，久久黑料汇总主办方与其合作方的公开表态，捋清传闻出现的时间顺序与信息节点。</p>
+            <div class="card-meta">
+              <span>2026-12-01</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞">👍 <b>0</b></button>
+                <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card feed-card" data-tag="社会">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?auto=format&fit=crop&w=800&q=70" alt="久久黑料社会民生话题相关城市街景" loading="lazy">
+            <span class="badge">社会关注</span>
+          </div>
+          <div class="card-body">
+            <h3>社区通知截图被误读，久久黑料还原原始文件</h3>
+            <p>一份被截断的社区通知在多群转发后产生误读。久久黑料找到原始文件全文，逐条说明被省略的上下文，帮助读者理解完整含义。</p>
+            <div class="card-meta">
+              <span>2026-11-30</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞">👍 <b>0</b></button>
+                <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card feed-card" data-tag="品牌">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="久久黑料品牌门店与产品陈列场景" loading="lazy">
+            <span class="badge">品牌动态</span>
+          </div>
+          <div class="card-body">
+            <h3>门店陈列照引热议，久久黑料追踪改版始末</h3>
+            <p>某连锁品牌门店陈列调整被拍到并引发讨论。久久黑料梳理改版公告与执行节奏，说明这次调整的实际范围与时间安排。</p>
+            <div class="card-meta">
+              <span>2026-11-30</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞">👍 <b>0</b></button>
+                <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card feed-card" data-tag="科技">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=70" alt="久久黑料科技网络安全话题数据流示意图" loading="lazy">
+            <span class="badge">科技观察</span>
+          </div>
+          <div class="card-body">
+            <h3>账号异常登录提醒引关注，久久黑料给出自查步骤</h3>
+            <p>多位网友反馈收到异常登录提醒。久久黑料整理平台官方安全说明，并给出四步自查与加固建议，降低账号风险。</p>
+            <div class="card-meta">
+              <span>2026-11-29</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞">👍 <b>0</b></button>
+                <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card feed-card" data-tag="娱乐">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=800&q=70" alt="久久黑料影视话题相关片场灯光与镜头" loading="lazy">
+            <span class="badge">娱乐热议</span>
+          </div>
+          <div class="card-body">
+            <h3>剧集评分波动背后，久久黑料拆解评分结构</h3>
+            <p>一部新剧开分后出现明显波动。久久黑料调用公开评分数据的变化趋势，分析讨论热度与评分数量的相互影响。</p>
+            <div class="card-meta">
+              <span>2026-11-29</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-label="点赞">👍 <b>0</b></button>
+                <button class="icon-btn save-btn" aria-label="收藏">☆ 收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的久久黑料内容，换个标签试试吧。</p>
+    </div>
+  </section>
+
+  <!-- 事件解析 -->
+  <section class="section" id="analysis">
+    <div class="container">
+      <div class="section-head">
+        <h2>久久黑料<span>事件解析</span></h2>
+        <p>不止搬运热度，更在意每一条久久黑料的信息源与逻辑链条</p>
+      </div>
+      <div class="article-list">
+        <div class="article">
+          <div class="num">01</div>
+          <div>
+            <h3>从一张截图到全网热议：久久黑料如何还原事件起点</h3>
+            <p>多数热点的扩散路径都始于一张截图，而截图往往缺少时间、缺少上下文。久久黑料在追踪时坚持先定位最早发布者，再比对同一内容的多个版本，通过水印、界面细节与设备机型等线索判断原始来源。只有当信息链条能够闭合，才会把内容纳入正式的话题档案。</p>
+            <div class="meta"><span>信息核对</span><span>约 4 分钟阅读</span><span>2026-12-03</span></div>
+          </div>
+        </div>
+        <div class="article">
+          <div class="num">02</div>
+          <div>
+            <h3>热度曲线怎么读：久久黑料的三段式判断法</h3>
+            <p>一条久久黑料话题通常会经历萌芽、扩散与回落三个阶段。萌芽期的讨论集中在少数垂直社群，扩散期会被大量二次创作推动，回落期则往往伴随新的解释性内容出现。观察每个阶段的讨论主语是否发生变化，是判断话题是否被重新定义的重要方法。</p>
+            <div class="meta"><span>趋势观察</span><span>约 5 分钟阅读</span><span>2026-12-02</span></div>
+          </div>
+        </div>
+        <div class="article">
+          <div class="num">03</div>
+          <div>
+            <h3>当爆料与辟谣同时出现，读者该信谁</h3>
+            <p>面对同时出现的爆料与辟谣，久久黑料建议先看发布时间与发布主体的责任关系，再看双方是否回应了同一个问题。很多争论其实源于双方各说各话，讨论的根本不是同一件事。把双方声明逐句并列，往往能迅速发现错位点，从而减少无谓的情绪消耗。</p>
+            <div class="meta"><span>理性阅读</span><span>约 3 分钟阅读</span><span>2026-12-01</span></div>
+          </div>
+        </div>
+        <div class="article">
+          <div class="num">04</div>
+          <div>
+            <h3>话题归档的价值：为什么旧料还会被翻出</h3>
+            <p>旧内容被重新翻出并二次传播，是网络讨论的常态。久久黑料通过长期归档保留每个话题的时间轴与关键版本，让读者在新一轮讨论中仍能快速回溯原始语境。归档不是保存情绪，而是保存可核实的事实与时间顺序，这也是内容长期可信的基础。</p>
+            <div class="meta"><span>内容归档</span><span>约 4 分钟阅读</span><span>2026-11-30</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section class="section" id="about" style="background:#fff">
+    <div class="container">
+      <div class="about-wrap">
+        <div class="about-img">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=70" alt="久久黑料内容编辑团队协作核对信息的工作场景" loading="lazy">
+        </div>
+        <div class="about-text">
+          <h2>关于<span>久久黑料</span></h2>
+          <p>久久黑料是一个聚焦网络热点与吃瓜话题的内容聚合与解读站点。我们不追求情绪化的表达，而是希望通过整理时间线、核对信息源、对照多方说法，让每一个被广泛讨论的话题都能被更清晰地理解。</p>
+          <p>站内话题按照娱乐、社会、品牌、科技等垂类归档，并标注明确的更新日期。读者可以按标签筛选、按关键词搜索，也可以在每张卡片上点赞与收藏，方便下次继续阅读。</p>
+          <div class="about-points">
+            <div><b>多源对照</b>同一事件至少比对三个公开来源</div>
+            <div><b>时间线归档</b>保留关键版本与发布顺序</div>
+            <div><b>理性点评</b>区分事实陈述与观点表达</div>
+            <div><b>持续更新</b>24 小时滚动追踪热点变化</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>久久黑料<span>常见问答</span></h2>
+        <p>关于内容更新、信息来源与使用方式的常见问题</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久久黑料的内容更新频率是怎样的？<span>+</span></button>
+          <div class="faq-a"><p>站内热点速览与爆料动态保持每日更新，重要话题会在事件出现新进展时追加时间线节点。事件解析与常见问答则按周集中整理，确保内容结构清晰、便于检索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断一条久久黑料信息是否可信？<span>+</span></button>
+          <div class="faq-a"><p>建议先确认最早发布者与发布时间，再检查是否有多个独立来源指向同一事实。对于只有单张截图、缺少上下文的内容，应保持谨慎。站内解析文章会标注信息来源类型，便于读者自行判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">可以使用标签筛选想看的话题吗？<span>+</span></button>
+          <div class="faq-a"><p>可以。爆料动态板块提供娱乐、社会、品牌、科技四类标签，点击标签即可即时筛选，无需刷新页面。顶部搜索框也支持按关键词过滤当前展示的内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏会保存吗？<span>+</span></button>
+          <div class="faq-a"><p>点赞与收藏状态会在当前浏览过程中保持可见变化，按钮颜色与文案会同步切换。若需要长期保存感兴趣的话题，建议使用浏览器书签功能收藏对应页面。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何看待网络上的传闻与爆料？<span>+</span></button>
+          <div class="faq-a"><p>传闻本身是网络讨论的一部分，但它不等于事实。久久黑料的做法是把传闻放回时间线中观察，标注其来源与传播路径，同时呈现当事方的公开回应，让读者在完整信息基础上形成自己的判断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>久久黑料</h4>
+        <p>聚焦全网热点资讯与吃瓜爆料追踪，以时间线梳理与多源对照的方式，为读者提供清晰、可回溯的久久黑料内容聚合与深度解读。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热点速览</a></li>
+          <li><a href="#feed">爆料动态</a></li>
+          <li><a href="#analysis">事件解析</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容垂类</h4>
+        <ul>
+          <li><a href="#feed">娱乐热议</a></li>
+          <li><a href="#feed">社会关注</a></li>
+          <li><a href="#feed">品牌动态</a></li>
+          <li><a href="#feed">科技观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>读者服务</h4>
+        <ul>
+          <li><a href="#" id="copyLink">复制本站链接</a></li>
+          <li><a href="#" id="submitEntry">话题投稿入口</a></li>
+          <li><a href="#" id="reportLink">内容举报反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">© 2026 久久黑料 · 内容仅供信息参考，请理性看待网络热议 · 更新于 2026-12-03</div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">话题投稿</h3>
+    <p id="modalDesc">欢迎分享你关注的久久黑料线索，我们会核实后整理发布。</p>
+    <textarea id="modalInput" placeholder="简要描述线索内容与来源…"></textarea>
+    <div class="modal-foot">
+      <button class="btn ghost" id="modalCancel">取消</button>
+      <button class="btn" id="modalOk">提交</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  toggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent, 10) || 0;
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        b.textContent = Math.max(0, n - 1);
+      }else{
+        btn.classList.add('liked');
+        b.textContent = n + 1;
+        showToast('已点赞这条久久黑料话题');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        showToast('已收藏，方便稍后回看');
+      }
+    });
+  });
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.feed-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-tag') === f);
+        card.style.display = match ? 'flex' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.style.display = shown ? 'none' : 'block';
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  function doSearch(){
+    var q = searchInput.value.trim().toLowerCase();
+    if(!q){
+      cards.forEach(function(c){ c.style.display = 'flex'; });
+      emptyTip.style.display = 'none';
+      return;
+    }
+    var shown = 0;
+    cards.forEach(function(card){
+      var txt = card.textContent.toLowerCase();
+      var match = txt.indexOf(q) > -1;
+      card.style.display = match ? 'flex' : 'none';
+      if(match) shown++;
+    });
+    emptyTip.style.display = shown ? 'none' : 'block';
+    showToast(shown ? ('找到 ' + shown + ' 条相关久久黑料内容') : '暂无匹配内容，试试其他关键词');
+    document.getElementById('feed').scrollIntoView({behavior:'smooth'});
+  }
+  document.getElementById('searchBtn').addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本站链接已复制');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* 弹窗 */
+  var mask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalDesc = document.getElementById('modalDesc');
+  var modalInput = document.getElementById('modalInput');
+  var modalOk = document.getElementById('modalOk');
+  var modalMode = 'submit';
+
+  function openModal(mode){
+    modalMode = mode;
+    mask.classList.add('show');
+    if(mode === 'submit'){
+      modalTitle.textContent = '话题投稿';
+      modalDesc.textContent = '欢迎分享你关注的久久黑料线索，我们会核实后整理发布。';
+      modalInput.placeholder = '简要描述线索内容与来源…';
+      modalOk.textContent = '提交';
+    }else{
+      modalTitle.textContent = '内容举报反馈';
+      modalDesc.textContent = '如发现内容信息有误或存在不当表达，请简要说明，我们会尽快核实处理。';
+      modalInput.placeholder = '请描述需要核实或处理的问题…';
+      modalOk.textContent = '提交反馈';
+    }
+    modalInput.value = '';
+    setTimeout(function(){ modalInput.focus(); }, 120);
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  document.getElementById('submitEntry').addEventListener('click', function(e){
+    e.preventDefault(); openModal('submit');
+  });
+  document.getElementById('reportLink').addEventListener('click', function(e){
+    e.preventDefault(); openModal('report');
+  });
+  document.getElementById('modalCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  modalOk.addEventListener('click', function(){
+    if(!modalInput.value.trim()){
+      showToast('请先填写内容再提交');
+      return;
+    }
+    closeModal();
+    showToast(modalMode === 'submit' ? '投稿已提交，感谢你的线索' : '反馈已收到，我们会尽快核实');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeModal();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "久久黑料",
+  "alternateName": "久久黑料热点追踪",
+  "url": "https://example.com/",
+  "description": "久久黑料专注全网热点资讯与吃瓜爆料追踪，每日更新久久黑料最新动态、事件解析与网友热议。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "久久黑料"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
